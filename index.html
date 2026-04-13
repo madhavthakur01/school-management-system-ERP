@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRM Public School | Shaping Futures</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="shortcut icon" href="/ASSETS/IMG/srm-shield-removebg-preview.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+    <!-- loader -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <img src="/ASSETS/IMG/srm-shield-removebg-preview.png" alt="SRM Logo">
+            </div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <div class="loader-text font-heritage text-gold">SHAPING FUTURES...</div>
+        </div>
+        <div class="loader-bg-half top"></div>
+        <div class="loader-bg-half bottom"></div>
+    </div>
+
+    <!-- top nav section  -->
+    <div class="top-nav py-2 border-bottom bg-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 col-md-7 text-center text-md-start mb-2 mb-md-0">
+                    <div class="contact-links small">
+                        <span class="me-3 text-muted">
+                            <i class="fas fa-map-marker-alt me-1 text-gold"></i> Raebareli, UP
+                        </span>
+                        <span class="text-muted">
+                            <i class="fas fa-phone me-1 text-gold"></i> +91 11 4567 8900
+                        </span>
+                    </div>
+                </div>
+                <div class="col-12 col-md-5 text-center text-md-end">
+                    <div class="utility-links d-flex justify-content-center justify-content-md-end gap-2">
+                        <a href="student-dashboard.html" class="btn btn-sm btn-outline-gold py-1 px-2 px-md-3">Student
+                            Login</a>
+                        <a href="parent-dashboard.html" class="btn btn-sm btn-outline-gold py-1 px-2 px-md-3">Parents
+                            Login</a>
+                        <a href="teacher-dashboard.html" class="btn btn-sm btn-outline-gold py-1 px-2 px-md-3">Teacher
+                            Login</a>
+                        <a href="admin-dashboard.html" class="btn btn-sm btn-outline-gold py-1 px-2 px-md-3">Admin
+                            Login</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- main nav -->
+    <nav class="navbar navbar-expand-lg sticky-top main-navbar py-2 py-lg-3">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a class="navbar-brand d-flex align-items-center flex-nowrap me-0" href="index.html">
+                <div class="logo-shield me-2">
+                    <img src="/ASSETS/IMG/srm-shield-removebg-preview.png" class="img-fluid" alt="logo"
+                        style="max-height: 45px;">
+                </div>
+                <div class="logo-text">
+                    <div class="brand-name font-heritage text-dark" style="font-size: 1.1rem; white-space: nowrap;">SRM
+                        PUBLIC SCHOOL</div>
+                    <div class="brand-tagline text-gold" style="font-size: 0.6rem; letter-spacing: 1px;">ESTD.
+                        1998 (UP BOARD AFFILIATED)</div>
+                </div>
+            </a>
+
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#premiumNav">
+                <span class="navbar-toggler-icon" style="width: 1.2em; height: 1.2em;"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="premiumNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link px-2 fw-semibold active" href="#">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link px-2 fw-semibold" href="#">ABOUT</a></li>
+                    <li class="nav-item"><a class="nav-link px-2 fw-semibold" href="#">ACADEMICS</a></li>
+                    <li class="nav-item"><a class="nav-link px-2 fw-semibold" href="#">BEYOND CLASSROOM</a></li>
+                    <li class="nav-item ms-lg-4 mt-3 mt-lg-0">
+                        <a href="#" class="text-decoration-none btn-premium d-block text-center">ADMISSIONS</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- header -->
+    <header class="hero-section position-relative overflow-hidden">
+        <div class="container mb-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-content-box py-5">
+                    <span class="sub-heading text-gold fw-bold mb-3 d-block">EXCELLENCE IN EDUCATION</span>
+                    <h1 class="display-3 font-heritage brand-dark mb-4">Empowering <br><span class="text-gold">Future
+                            Leaders</span></h1>
+                    <p class="lead text-muted mb-5 pe-lg-5">
+                        SRM Public School provides a dynamic learning environment where traditional values meet modern
+                        innovation to nurture curiosity and integrity.
+                    </p>
+                    <div class="hero-action-btns d-flex flex-wrap gap-3">
+                        <a href="#" class="btn-premium text-decoration-none text-center">LEARN MORE</a>
+                        <a href="tel:+911145678900"
+                            class="btn btn-outline-dark rounded-0 px-4 py-2 fw-bold letter-spacing-1">
+                            <i class="fas fa-calendar-alt me-2"></i>BOOK A TOUR
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 py-5">
+                    <div class="hero-img-wrapper">
+                        <img src="https://img.freepik.com/free-vector/man-getting-award-writing_74855-5891.jpg?semt=ais_hybrid&w=740&q=80"
+                            alt="Student" class="img-fluid main-hero-img shadow-lg w-100">
+                        <div class="achievement-card bg-white p-3 shadow position-absolute">
+                            <div class="d-flex align-items-center">
+                                <div class="icon-circle bg-gold text-white me-3">
+                                    <i class="fas fa-trophy text-gold"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-0 fw-bold">100% Result</h6>
+                                    <small class="text-muted">Academic Excellence</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- <div class="hero-wave">
+        <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C58.31,113.8,122.84,103,181.82,84.49,235.6,67.75,282,56.77,321.39,56.44Z" class="shape-fill"></path>
+        </svg>
+    </div> -->
+    </header>
+    <!-- stats -->
+    <section class="stats-section py-5" style="background-color: #f4f4f4;">
+        <div class="container py-lg-4">
+
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <div class="heading-wrapper">
+                        <span class="text-gold fw-bold small-caps mb-2 d-block">Legacy of Excellence</span>
+                        <h2 class="font-heritage brand-dark section-title">SRM BY THE NUMBERS</h2>
+                        <div class="premium-divider">
+                            <span class="line"></span>
+                            <i class="fas fa-graduation-cap gold-icon"></i>
+                            <span class="line"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 text-center">
+                <div class="col-6 col-md-3">
+                    <div class="stat-card p-4">
+                        <h2 class="counter text-gold fw-bold display-4 mb-0" data-target="15">0</h2>
+                        <p class="text-dark fw-semibold mt-2">Years of Excellence</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stat-card p-4">
+                        <h2 class="counter text-gold fw-bold display-4 mb-0" data-target="5000">0</h2>
+                        <p class="text-dark fw-semibold mt-2">Happy Students</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stat-card p-4">
+                        <h2 class="counter text-gold fw-bold display-4 mb-0" data-target="50">0</h2>
+                        <p class="text-dark fw-semibold mt-2">Expert Teachers</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stat-card p-4">
+                        <h2 class="counter text-gold fw-bold display-4 mb-0" data-target="100">0</h2>
+                        <p class="text-dark fw-semibold mt-2">Success Rate %</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- acadmic program -->
+    <section class="programs-section position-relative overflow-hidden">
+        <div class="parallax-bg-wrap"></div>
+        <div class="overlay-mask"></div>
+
+        <div class="container py-5 position-relative" style="z-index: 5;">
+            <div class="row mb-5 py-4">
+                <div class="col-12 text-center">
+                    <span class="text-gold fw-bold small-caps mb-2 d-block">Academic Path</span>
+                    <h2 class="font-heritage text-white section-title">OUR PROGRAMS</h2>
+                    <div class="premium-divider">
+                        <span class="line"></span>
+                        <i class="fas fa-graduation-cap gold-icon"></i>
+                        <span class="line"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 pb-5">
+                <div class="col-md-4 program-item">
+                    <div class="premium-card">
+                        <div class="card-image-box">
+                            <img src="https://images.pexels.com/photos/301920/pexels-photo-301920.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Pre-Primary">
+                            <span class="card-badge">Foundation</span>
+                        </div>
+                        <div class="card-body-content">
+                            <div class="icon-frame"><i class="fas fa-child"></i></div>
+                            <h4 class="font-heritage text-white mb-3">Pre-Primary</h4>
+                            <p class="text-light-50 small mb-4">A nurturing environment focusing on play-based holistic
+                                development.</p>
+                            <a href="#" class="btn-card-gold">VIEW CURRICULUM <i
+                                    class="fas fa-chevron-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 program-item">
+                    <div class="premium-card active-card">
+                        <div class="card-image-box">
+                            <img src="https://images.pexels.com/photos/256417/pexels-photo-256417.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Primary">
+                            <span class="card-badge">Intermediate</span>
+                        </div>
+                        <div class="card-body-content">
+                            <div class="icon-frame"><i class="fas fa-book-reader"></i></div>
+                            <h4 class="font-heritage text-white mb-3">Primary Wing</h4>
+                            <p class="text-light-50 small mb-4">Building core competencies through interactive and
+                                engaging learning.</p>
+                            <a href="#" class="btn-card-gold">VIEW CURRICULUM <i
+                                    class="fas fa-chevron-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 program-item">
+                    <div class="premium-card">
+                        <div class="card-image-box">
+                            <img src="https://images.pexels.com/photos/5212324/pexels-photo-5212324.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Senior">
+                            <span class="card-badge">Advanced</span>
+                        </div>
+                        <div class="card-body-content">
+                            <div class="icon-frame"><i class="fas fa-microscope"></i></div>
+                            <h4 class="font-heritage text-white mb-3">Senior School</h4>
+                            <p class="text-light-50 small mb-4">Preparing students for academic excellence and global
+                                leadership.</p>
+                            <a href="#" class="btn-card-gold">VIEW CURRICULUM <i
+                                    class="fas fa-chevron-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- chairman vision/massage -->
+    <section class="chairman-section position-relative overflow-hidden py-5">
+        <div class="vision-parallax-bg"></div>
+        <div class="vision-overlay"></div>
+
+        <div class="container py-5 position-relative" style="z-index: 5;">
+            <div class="row justify-content-center">
+                <div class="col-12 text-center mb-5">
+                    <span class="text-gold fw-bold small-caps mb-2 d-block">Our Vision</span>
+                    <h2 class="font-heritage text-white section-title">OUR CHAIRMAN</h2>
+                    <div class="premium-divider">
+                        <span class="line"></span>
+                        <i class="fa-solid fa-message text-gold"></i> <span class="line"></span>
+                    </div>
+                </div>
+                <div class="col-lg-10">
+                    <div class="vision-glass-card d-flex flex-column flex-md-row align-items-center">
+                        <div class="chairman-img-box">
+                            <img src="/ASSETS/IMG/hm.png" alt="Chairman" class="img-fluid">
+                            <div class="name-tag">
+                                <h5 class="font-heritage text-white mb-0">Mr. Hari Shankar Maurya</h5>
+                                <small class="text-gold">FOUNDER & CHAIRMAN</small>
+                            </div>
+                        </div>
+
+                        <div class="vision-text-box p-4 p-lg-5">
+                            <i class="fas fa-quote-left quote-icon mb-3"></i>
+                            <span class="text-gold fw-bold small-caps mb-2 d-block">Leadership Message</span>
+                            <h2 class="font-heritage text-white mb-4">Shaping Tomorrow's <span
+                                    class="text-gold">Innovators</span></h2>
+                            <p class="text-white-50 lead-text mb-4">
+                                "Education is not just the filling of a pail, but the lighting of a fire. At SRM Public
+                                School, we believe in nurturing every child's unique potential through a blend of
+                                traditional wisdom and modern scientific temper."
+                            </p>
+                            <div class="signature">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Jon_Kirsch_Signature.png"
+                                    alt="Signature" class="signature-img" style="filter: invert(1); opacity: 0.7;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- campus -->
+    <section class="facilities-section py-5 bg-white">
+        <div class="container py-lg-5">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <span class="text-gold fw-bold small-caps mb-2 d-block">World Class Environment</span>
+                    <h2 class="font-heritage brand-dark section-title">CAMPUS FACILITIES</h2>
+                    <div class="premium-divider">
+                        <span class="line"></span>
+                        <i class="fas fa-landmark gold-icon"></i>
+                        <span class="line"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3 facility-item">
+                    <div class="facility-card text-center p-4">
+                        <div class="facility-icon-wrap mb-4">
+                            <i class="fas fa-microscope"></i>
+                        </div>
+                        <h5 class="font-heritage brand-dark mb-3">Science Labs</h5>
+                        <p class="small text-muted">Advanced equipment for physics, chemistry, and biology research.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 facility-item">
+                    <div class="facility-card text-center p-4">
+                        <div class="facility-icon-wrap mb-4">
+                            <i class="fas fa-volleyball-ball"></i>
+                        </div>
+                        <h5 class="font-heritage brand-dark mb-3">Sports Complex</h5>
+                        <p class="small text-muted">International standard courts for basketball, tennis, and more.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 facility-item">
+                    <div class="facility-card text-center p-4">
+                        <div class="facility-icon-wrap mb-4">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h5 class="font-heritage brand-dark mb-3">IT Center</h5>
+                        <p class="small text-muted">Modern computer labs with high-speed internet and latest software.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 facility-item">
+                    <div class="facility-card text-center p-4">
+                        <div class="facility-icon-wrap mb-4">
+                            <i class="fas fa-book-reader"></i>
+                        </div>
+                        <h5 class="font-heritage brand-dark mb-3">Smart Library</h5>
+                        <p class="small text-muted">A vast collection of digital and physical books for curious minds.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- gallery -->
+    <section class="gallery-section py-5">
+        <div class="container py-lg-5">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <span class="text-gold fw-bold small-caps mb-2 d-block">Glimpses of Life</span>
+                    <h2 class="font-heritage brand-dark section-title">CAMPUS GALLERY</h2>
+                    <div class="premium-divider">
+                        <span class="line"></span>
+                        <i class="fas fa-camera gold-icon"></i>
+                        <span class="line"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item shadow-sm">
+                        <img src="/ASSETS/IMG/annual.png" alt="Campus View">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item shadow-sm">
+                        <img src="/ASSETS/IMG/devotee.png" alt="Library">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item shadow-sm">
+                        <img src="/ASSETS/IMG/dance.png" alt="Classroom">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item shadow-sm">
+                        <img src="/ASSETS/IMG/rakhi.png" alt="Playground">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item shadow-sm">
+                        <img src="/ASSETS/IMG/building.png" alt="Sports">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item shadow-sm">
+                        <img src="/ASSETS/IMG/pride.png" alt="Laboratory">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-5 text-center">
+                <a href="#" class="btn btn-outline-dark rounded-0 px-4 py-2 fw-bold letter-spacing-1">
+                    VIEW ALL PHOTOS
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- events -->
+    <section class="events-section py-5 bg-white">
+        <div class="container py-lg-5">
+
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <span class="text-gold fw-bold small-caps mb-2 d-block">Campus Highlights</span>
+                    <h2 class="font-heritage brand-dark section-title">UPCOMING EVENTS</h2>
+                    <div class="premium-divider">
+                        <span class="line"></span>
+                        <i class="fas fa-calendar-alt gold-icon"></i>
+                        <span class="line"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 event-item">
+                    <div class="event-card-premium h-100 d-flex flex-column">
+                        <div class="event-img-box">
+                            <img src="https://images.pexels.com/photos/8471799/pexels-photo-8471799.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Science">
+                            <div class="event-category">ACADEMICS</div>
+                        </div>
+                        <div class="event-body p-4 d-flex flex-column flex-grow-1">
+                            <div class="event-meta mb-2">
+                                <span class="text-gold fw-bold me-3"><i class="far fa-clock me-1"></i> 10:00 AM</span>
+                                <span class="text-muted"><i class="far fa-calendar-check me-1"></i> 15 Jan, 2026</span>
+                            </div>
+                            <h5 class="font-heritage brand-dark mb-3">Annual Science & Innovation Expo</h5>
+                            <p class="text-muted small flex-grow-1">Discover the next generation of scientists as
+                                students showcase their research projects.</p>
+                            <hr class="opacity-10">
+                            <a href="#" class="event-link">EVENT DETAILS <i class="fas fa-chevron-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 event-item">
+                    <div class="event-card-premium h-100 d-flex flex-column">
+                        <div class="event-img-box">
+                            <img src="https://images.pexels.com/photos/8613312/pexels-photo-8613312.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Sports">
+                            <div class="event-category">SPORTS</div>
+                        </div>
+                        <div class="event-body p-4 d-flex flex-column flex-grow-1">
+                            <div class="event-meta mb-2">
+                                <span class="text-gold fw-bold me-3"><i class="far fa-clock me-1"></i> 08:30 AM</span>
+                                <span class="text-muted"><i class="far fa-calendar-check me-1"></i> 20 Jan, 2026</span>
+                            </div>
+                            <h5 class="font-heritage brand-dark mb-3">Inter-School Basketball Championship</h5>
+                            <p class="text-muted small flex-grow-1">A high-energy tournament featuring the best varsity
+                                teams from the region.</p>
+                            <hr class="opacity-10">
+                            <a href="#" class="event-link">EVENT DETAILS <i class="fas fa-chevron-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 event-item">
+                    <div class="event-card-premium h-100 d-flex flex-column">
+                        <div class="event-img-box">
+                            <img src="https://images.pexels.com/photos/764681/pexels-photo-764681.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Cultural">
+                            <div class="event-category">CULTURAL</div>
+                        </div>
+                        <div class="event-body p-4 d-flex flex-column flex-grow-1">
+                            <div class="event-meta mb-2">
+                                <span class="text-gold fw-bold me-3"><i class="far fa-clock me-1"></i> 09:00 AM</span>
+                                <span class="text-muted"><i class="far fa-calendar-check me-1"></i> 26 Jan, 2026</span>
+                            </div>
+                            <h5 class="font-heritage brand-dark mb-3">Republic Day Grand Celebration</h5>
+                            <p class="text-muted small flex-grow-1">Commemorating our national heritage with patriotic
+                                performances and parade.</p>
+                            <hr class="opacity-10">
+                            <a href="#" class="event-link">EVENT DETAILS <i class="fas fa-chevron-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- succus story -->
+    <section class="testimonial-horizontal-section">
+        <div class="scrolling-watermark">COMMUNITY</div>
+
+        <div class="content-wrapper">
+            <div class="container-fluid">
+                <div class="row mb-5 text-center section-header-box">
+                    <div class="col-12">
+                        <span class="text-gold fw-bold small-caps mb-2 d-block">Testimonials</span>
+                        <h2 class="font-heritage text-white display-4">Voices of Trust</h2>
+                        <div class="premium-divider">
+                            <span class="line"></span>
+                            <i class="fa-solid fa-bullhorn gold-icon"></i> <span class="line"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-track">
+                    <div class="testimonial-item">
+                        <div class="premium-glass-card">
+                            <div class="d-flex align-items-center mb-4">
+                                <img src="https://images.pexels.com/photos/1181690/pexels-photo-1181690.jpeg?auto=compress&cs=tinysrgb&w=150"
+                                    alt="Parent" class="parent-img">
+                                <div class="ms-3">
+                                    <h5 class="text-white font-heritage mb-0">Anjali Sharma</h5>
+                                    <small class="text-gold">Grade 8 Parent</small>
+                                </div>
+                            </div>
+                            <p class="text-white-50 fs-5 mb-4">"SRM Public School has provided a balanced environment
+                                for my child's growth. The focus on character is what sets them apart."</p>
+                            <div class="mt-auto text-gold small">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item">
+                        <div class="premium-glass-card">
+                            <div class="d-flex align-items-center mb-4">
+                                <img src="https://images.pexels.com/photos/712513/pexels-photo-712513.jpeg?auto=compress&cs=tinysrgb&w=150"
+                                    alt="Parent" class="parent-img">
+                                <div class="ms-3">
+                                    <h5 class="text-white font-heritage mb-0">Vikram Singh</h5>
+                                    <small class="text-gold">Grade 5 Parent</small>
+                                </div>
+                            </div>
+                            <p class="text-white-50 fs-5 mb-4">"The science labs and infrastructure are truly global. My
+                                son is now more curious and innovative than ever."</p>
+                            <div class="mt-auto text-gold small">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item">
+                        <div class="premium-glass-card">
+                            <div class="d-flex align-items-center mb-4">
+                                <img src="https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                    alt="Parent" class="parent-img">
+                                <div class="ms-3">
+                                    <h5 class="text-white font-heritage mb-0">Dr. Sameer Khan</h5>
+                                    <small class="text-gold">Grade 10 Parent</small>
+                                </div>
+                            </div>
+                            <p class="text-white-50 fs-5 mb-4">"Finding a school that values sports as much as academics
+                                was a challenge until we found SRM. Excellence in every step."</p>
+                            <div class="mt-auto text-gold small">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-track">
+                        <div class="testimonial-item d-flex align-items-center justify-content-center">
+                            <div class="view-more-box text-center">
+                                <div class="pulse-button mb-4">
+                                    <a href="testimonials.html" class="circular-btn">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                                <h5 class="text-white font-heritage mb-2">View All Stories</h5>
+                                <p class="text-gold small-caps">Read More Success Stories</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- cta -->
+    <section class="cta-banner py-5">
+        <div class="container">
+            <div
+                class="cta-box d-flex flex-column flex-lg-row align-items-center justify-content-between p-5 shadow-lg">
+                <div class="cta-content text-center text-lg-start mb-4 mb-lg-0">
+                    <h2 class="font-heritage text-white mb-2">Admissions Open for 2026-27</h2>
+                    <p class="text-white-50 mb-0">Secure your child's future with India's most trusted educational
+                        legacy.</p>
+                </div>
+                <div class="cta-actions">
+                    <a href="#" class="btn btn-gold-fill px-5 py-3 fw-bold">APPLY NOW</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer section -->
+
+    <footer class="footer-section pt-5 pb-3">
+        <div class="container pt-5">
+            <div class="row g-4 mb-5">
+                <div class="col-lg-4">
+                    <div class="footer-logo mb-4">
+                        <h3 class="font-heritage text-white mb-0">SRM PUBLIC SCHOOL</h3>
+                        <small class="text-gold letter-spacing-2">ESTD. 1998 (UP BOARD AFFILIATED)</small>
+                    </div>
+                    <p class="text-white-50 small mb-4 pe-lg-5">
+                        Nurturing young minds through a blend of traditional values and modern innovation. We are
+                        committed to excellence in education.
+                    </p>
+                    <div class="social-icons d-flex gap-3">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <h5 class="text-white font-heritage mb-4">Quick Links</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Academics</a></li>
+                        <li><a href="#">Admissions</a></li>
+                        <li><a href="#">Campus Life</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <h5 class="text-white font-heritage mb-4">Resources</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Parent Portal</a></li>
+                        <li><a href="#">Online Fee</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Sitemap</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4">
+                    <h5 class="text-white font-heritage mb-4">Contact Info</h5>
+                    <div class="contact-item d-flex mb-3">
+                        <i class="fas fa-map-marker-alt text-gold mt-1 me-3"></i>
+                        <p class="text-white-50 small mb-0">Pichhawara, Near Indian Oil Petrol Pump, Raebareli, UP - 229001</p>
+                    </div>
+                    <div class="contact-item d-flex mb-3">
+                        <i class="fas fa-phone text-gold mt-1 me-3"></i>
+                        <p class="text-white-50 small mb-0">+91 11 4567 8900<br>+91 9876 543 210</p>
+                    </div>
+                    <div class="contact-item d-flex">
+                        <i class="fas fa-envelope text-gold mt-1 me-3"></i>
+                        <p class="text-white-50 small mb-0">info@srmpublicschool.com<br>admissions@srmschool.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-secondary opacity-25">
+
+            <div class="row pt-3 align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="text-white-50 small mb-0">© 2026 SRM Public School. All Rights Reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+                    <p class="text-white-50 small mb-0">Designed with <i class="fas fa-heart text-gold mx-1"></i> MADHAV
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Enquiry Modal Popup -->
+    <div class="modal fade" id="enquiryModal" tabindex="-1" aria-labelledby="enquiryModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 shadow-lg" style="border-radius: 15px; overflow: hidden;">
+                <div class="row g-0">
+                    <div class="col-md-5 d-none d-md-block position-relative">
+                        <img src="https://images.pexels.com/photos/5905445/pexels-photo-5905445.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Enquiry" class="img-fluid w-100 h-100 object-fit-cover">
+                        <div class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-4" style="background: linear-gradient(to top, rgba(0,26,51,0.9), transparent);">
+                            <h4 class="font-heritage text-white mb-1">Join Our Legacy</h4>
+                            <p class="text-gold small mb-0">Admissions Open 2026</p>
+                        </div>
+                    </div>
+                    <div class="col-md-7 position-relative">
+                        <button type="button" class="btn-close position-absolute top-0 end-0 m-3 shadow-none" data-bs-dismiss="modal" aria-label="Close" style="z-index: 10;"></button>
+                        <div class="modal-body p-4 p-lg-5">
+                            <div class="mb-4 text-center text-md-start">
+                                <span class="text-gold fw-bold small-caps mb-1 d-block">Welcome</span>
+                                <h3 class="font-heritage brand-dark mb-2">QUICK ENQUIRY</h3>
+                                <p class="text-muted small">Fill out the form below and our counseling team will get back to you shortly.</p>
+                            </div>
+                            <form id="enquiryForm">
+                                <div class="row g-3">
+                                    <div class="col-sm-6">
+                                        <label class="form-label small fw-bold text-dark">Student Name</label>
+                                        <input type="text" class="form-control shadow-none border-secondary-subtle" placeholder="Student Name" required>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label class="form-label small fw-bold text-dark">Parent Name</label>
+                                        <input type="text" class="form-control shadow-none border-secondary-subtle" placeholder="Parent Name" required>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label class="form-label small fw-bold text-dark">Contact No.</label>
+                                        <input type="tel" class="form-control shadow-none border-secondary-subtle" placeholder="+91" required>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label class="form-label small fw-bold text-dark">Grade</label>
+                                        <select class="form-select shadow-none border-secondary-subtle" required>
+                                            <option value="" selected disabled>Select Grade</option>
+                                            <option value="Pre-Primary">Pre-Primary</option>
+                                            <option value="Primary">Primary</option>
+                                            <option value="Middle">Middle</option>
+                                            <option value="Secondary">Secondary</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label small fw-bold text-dark">Message (Optional)</label>
+                                        <textarea class="form-control shadow-none border-secondary-subtle" rows="2" placeholder="Any specific queries?"></textarea>
+                                    </div>
+                                    <div class="col-12 mt-4">
+                                        <button type="submit" class="btn btn-premium w-100 rounded-0 py-2 border-0" style="background-color: var(--brand-dark); color: white;">SUBMIT ENQUIRY</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal Popup -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-hidden="true" data-bs-backdrop="static">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg" style="border-radius: 15px; overflow: hidden; background-color: var(--brand-dark);">
+                <div class="modal-body p-5 text-center text-white">
+                    <div style="font-size: 3rem; color: var(--brand-gold); margin-bottom: 20px;">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 class="font-heritage mb-3">Enquiry Submitted!</h3>
+                    <p class="text-white-50 mb-4">We will get back to you soon.</p>
+                    <button type="button" class="btn btn-outline-gold px-4 py-2" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
